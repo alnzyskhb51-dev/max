@@ -1,0 +1,1 @@
+local args = { [1] = game:GetService("Players"):FindFirstChild("اسم  الي بتسحبه") }  game:GetService("ReplicatedStorage").CarryEvent:FireServer(unpack(args)) 
